@@ -1,0 +1,16 @@
+# Local/editor/build output; keep source snapshots clean.
+build*/
+.git/
+.continue/
+.qtcreator/
+.qtc_clangd/
+*.o
+*.obj
+*.exe
+*.dll
+*.a
+*.log
+*.bak*
+*.orig
+*.problems
+

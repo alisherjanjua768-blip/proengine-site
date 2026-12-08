@@ -1,0 +1,62 @@
+{
+  "Executable": "Installed ProEngine v31.3.0-test build (absolute path omitted)",
+  "Seed": 20261208,
+  "RandomCases": 5000,
+  "TimestampUtc": "2026-12-08T16:06:26.8863282Z",
+  "Results": [
+    {
+      "Id": "Arithmetic (5014 numeric assertions)",
+      "Group": "Arithmetic",
+      "Status": "PASS",
+      "Detail": "188 ms"
+    },
+    {
+      "Id": "malformed declaration",
+      "Group": "Invalid input",
+      "Status": "PASS",
+      "Detail": "Rejected with expected script-error exit code."
+    },
+    {
+      "Id": "incomplete expression",
+      "Group": "Invalid input",
+      "Status": "PASS",
+      "Detail": "Rejected with expected script-error exit code."
+    },
+    {
+      "Id": "unknown identifier",
+      "Group": "Invalid input",
+      "Status": "PASS",
+      "Detail": "Rejected with expected script-error exit code."
+    },
+    {
+      "Id": "wrong len argument",
+      "Group": "Invalid input",
+      "Status": "PASS",
+      "Detail": "Rejected with expected script-error exit code."
+    },
+    {
+      "Id": "negative factorial",
+      "Group": "Invalid input",
+      "Status": "PASS",
+      "Detail": "Rejected with expected script-error exit code."
+    },
+    {
+      "Id": "pop empty list",
+      "Group": "Invalid input",
+      "Status": "PASS",
+      "Detail": "Rejected with expected script-error exit code."
+    },
+    {
+      "Id": "excessive nesting is rejected safely",
+      "Group": "Invalid input",
+      "Status": "PASS",
+      "Detail": "Rejected with expected script-error exit code."
+    },
+    {
+      "Id": "qa_test_suite.pro",
+      "Group": "Existing QA suite",
+      "Status": "FAIL",
+      "Detail": "exit 1: [Script Error] Undefined variable 'mean'"
+    }
+  ]
+}
