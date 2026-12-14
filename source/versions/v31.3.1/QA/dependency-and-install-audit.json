@@ -1,0 +1,60 @@
+{
+  "Version": "31.3.1",
+  "Build": {
+    "Succeeded": true,
+    "SourceMatchesBuild": true,
+    "SourceTreeSHA256": "5BC8AC5F5386C7AA6BF140539E0E8AE86E790004D380AA6859B592B1FEA4DBEC",
+    "SourceFileCount": 543,
+    "ExecutableSHA256": "803A2476E874F77D0C99A958C0B73128AA2F9A335EF83B6A714AB1DD3926426A",
+    "RandomSeed": 20261208,
+    "RandomCases": 5000,
+    "NumericAssertions": 5014,
+    "InvalidInputProbes": 9,
+    "ExistingSuite": "27 passed, 0 failed",
+    "QMake": "6.11.2",
+    "Compiler": "g++.exe (Rev3, Built by MSYS2 project) 16.2.0",
+    "Make": "GNU Make 4.4.1"
+  },
+  "BuildDependencies": {
+    "Qt6": "6.11.2",
+    "GCC": "16.2.0",
+    "GNUmake": "4.4.1",
+    "Python": "3.14.7",
+    "Arrow": "25.0.1",
+    "Highway": "1.4.0",
+    "LlamaCpp": "1~0.4.0",
+    "OpenBLAS": "0.3.34",
+    "InnoSetup": "6.7.3",
+    "ToolchainRoot": "C:\\msys64\\ucrt64",
+    "AllVerifiedPresent": true
+  },
+  "Runtime": {
+    "StaticPEFilesChecked": 152,
+    "UnresolvedImports": 0,
+    "PythonRuntime": "libpython3.14.dll and Python 3.14.7 standard library bundled",
+    "IsolatedPythonProbe": "PASS: import json and execute assertion with MSYS2 removed from PATH",
+    "OptionalModelWeights": "Not bundled; no model weights were present in the staging folder. llama.cpp code/runtime is bundled, but user supplied model weights are needed for local LLM inference."
+  },
+  "Installer": {
+    "Compiled": true,
+    "Bytes": 58517083,
+    "SHA256": "2D304760D392856BA8FAC21135ECA55B36EBA02E420303A8F445F29413BD3483",
+    "SilentInstallExitCode": 0,
+    "InstallLog": "C:\\Users\\Administrator\\Documents\\Codex\\ProEngine-v31.3.1-install-final.log",
+    "InstalledDirectory": "C:\\Users\\Administrator\\Documents\\Codex\\ProEngine\\versions\\v31.3.1",
+    "UninstallEntry": false,
+    "DesktopOrStartMenuShortcut": false,
+    "Reason": "Managed Windows session denies registry and shortcut writes; installer is version-scoped, uninstall is manual folder removal, previous version folders remain."
+  },
+  "InstalledApp": {
+    "ExecutableSHA256": "803A2476E874F77D0C99A958C0B73128AA2F9A335EF83B6A714AB1DD3926426A",
+    "ExecutableMatchesBuilt": true,
+    "PythonDllSHA256": "00A50139A84F88073B43BB49FCEAA2DE4CE63263E38C86926EC3225A9D8E2915",
+    "PythonRuntimeProbeExitCode": 0,
+    "GuiStarted": true,
+    "GuiWindowTitle": "ProEngine",
+    "GuiResponding": true,
+    "OldVersionInstallPreserved": true
+  },
+  "TimestampUtc": "2026-12-14T14:38:29.9617909Z"
+}
