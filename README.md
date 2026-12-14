@@ -1,17 +1,16 @@
 # ProEngine
 
-This repository hosts the ProEngine website and versioned source snapshots. Public installers and release notes are published through GitHub Releases; source archives are stored under `source/versions/` so each version has its own code, QA harness, manifest, and checksums.
+ProEngine's GitHub repository keeps versioned source snapshots, QA results, installer releases, and the website. **v31.3.1 is the current release.** v31.3.0 and earlier release assets remain available in GitHub Releases.
 
-## Source snapshots
+## Current release
 
-- [v31.3.0 source package](source/versions/v31.3.0/README.md)
+- [v31.3.1 installer and source archive](https://github.com/alisherjanjua768-blip/proengine-site/releases/tag/v31.3.1)
+- [v31.3.1 source, QA, dependencies, and install record](source/versions/v31.3.1/README.md)
 - [Source snapshot index](source/README.md)
+- [Website](index.html)
 
-The v31.3.0 source package includes the C++/Qt application, bundled AsmJit and Highway sources, the separate ProIDE prototype, and the QA harness. The baseline run is diagnostic and is not a source-matched certification; see the version README and QA report.
+The v31.3.1 source-bound QA run passed 5,014 arithmetic assertions, nine invalid-input probes, and the existing 27-case engine suite. Its audit verifies a clean source build, a bundled Python runtime, zero unresolved imports across 152 packaged PE files, and installation of the same executable hash that was tested. No model weights are bundled; local LLM inference requires a user supplied model.
 
-## Website and releases
+The installer installs into a versioned folder, preserving prior folders. This build has no Start Menu shortcut or Programs uninstall entry; remove it by deleting its version folder.
 
-The existing website remains at `index.html`. Installers and release notes remain in GitHub Releases. Source snapshots are archived separately and do not replace or move existing website files or release assets.
-
-No project-wide license was found in the source snapshot. No license is asserted here on the author's behalf; third-party notices remain with their respective sources.
-
+No project-wide license is asserted here. Third-party notices remain with their respective sources.
